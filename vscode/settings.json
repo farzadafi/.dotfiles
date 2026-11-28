@@ -19,6 +19,7 @@
   "search.exclude": {
     "**/.git": true
   },
+  "git.autofetch": true,
   "[xml]": {
     "editor.defaultFormatter": "redhat.vscode-xml",
     "editor.formatOnSave": true

@@ -2,7 +2,8 @@
   "[json]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
-  "terminal.integrated.fontFamily": "Inconsolata Nerd Font Mono",
+  "terminal.integrated.fontFamily": "'MesloLGS Nerd Font Mono'",
+  "terminal.integrated.gpuAcceleration": "on",
   "latex-workshop.formatting.latex": "latexindent",
   "terminal.integrated.fontSize": 14,
   "terminal.integrated.fontWeight": " normal",

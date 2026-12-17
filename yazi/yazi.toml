@@ -1,0 +1,10 @@
+[opener]
+code = [
+    { run = 'code "%s"', orphan = true, desc = "VS Code" }
+]
+
+[open]
+prepend_rules = [
+    { url = "*/", use = [ "open", "code" ] },
+    { url = "*",  use = [ "open", "code" ] },
+]

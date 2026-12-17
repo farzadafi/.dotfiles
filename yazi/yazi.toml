@@ -1,15 +1,15 @@
 [opener]
 code = [
-    { run = 'code "%s"', orphan = true, desc = "VS Code" }
+    { run = 'code %s', orphan = true, desc = "VS Code" }
 ]
 terminal = [
     { run = 'xfce4-terminal', orphan = true, desc = "Xfce4 Terminal" }
 ]
 vim = [
-    { run = 'vim "%s"', block = true, desc = "Vim" }
+    { run = 'vim %s', block = true, desc = "Vim" }
 ]
 mousepad = [
-    { run = 'mousepad "%s"', orphan = true, desc = "Mousepad" }
+    { run = 'mousepad %s', orphan = true, desc = "Mousepad" }
 ]
 
 [open]

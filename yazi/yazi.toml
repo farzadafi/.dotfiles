@@ -2,9 +2,16 @@
 code = [
     { run = 'code "%s"', orphan = true, desc = "VS Code" }
 ]
+terminal = [
+    { run = 'xfce4-terminal', orphan = true, desc = "Xfce4 Terminal" }
+]
+vim = [
+    { run = 'vim "%s"', block = true, desc = "Vim" }
+]
 
 [open]
 prepend_rules = [
-    { url = "*/", use = [ "open", "code" ] },
-    { url = "*",  use = [ "open", "code" ] },
+    { url = "*/", use = [ "open", "code", "terminal" ] },
+    { mime = "text/*", use = [ "vim" ] },
+    { url = "*", use = [ "open", "code", "terminal" ] },
 ]

@@ -8,10 +8,18 @@ terminal = [
 vim = [
     { run = 'vim "%s"', block = true, desc = "Vim" }
 ]
+mousepad = [
+    { run = 'mousepad "%s"', orphan = true, desc = "Mousepad" }
+]
 
 [open]
+default = [
+    { mime = "text/*", use = [ "vim" ] },
+    { url = "*", use = [ "open" ] },
+]
+
 prepend_rules = [
     { url = "*/", use = [ "open", "code", "terminal" ] },
-    { mime = "text/*", use = [ "vim" ] },
-    { url = "*", use = [ "open", "code", "terminal" ] },
+    { mime = "text/*", use = [ "vim", "mousepad", "code" ] },
+    { url = "*", use = [ "open", "code", "terminal", "mousepad" ] },
 ]
